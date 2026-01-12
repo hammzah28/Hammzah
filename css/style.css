@@ -1,0 +1,233 @@
+/* =========================
+   GLOBAL RESET & VARIABLES
+   ========================= */
+:root {
+  /* Background shades */
+  --bg-main: #0b1020;
+  --bg-card: #121a33;
+  --bg-header: #111827;
+
+  /* Text (ALL WHITE) */
+  --text-main: #ffffff;
+  --text-muted: #cbd5f5;
+
+  /* Accent colours (student-attractive) */
+  --accent-1: #38bdf8; /* cyan blue */
+  --accent-2: #22c55e; /* green */
+  --accent-3: #a855f7; /* purple */
+
+  --border-color: rgba(255,255,255,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BODY & BACKGROUND
+   ========================= */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background:
+    radial-gradient(circle at top, #1e293b, var(--bg-main));
+  color: var(--text-main);
+  line-height: 1.7;
+  min-height: 100vh;
+  transition: background 0.4s ease;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.page-header {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b
+  );
+  padding: 3rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.4s ease;
+}
+
+.page-header h1 {
+  font-size: 2.6rem;
+  color: var(--text-main);
+  margin-bottom: 0.6rem;
+}
+
+.page-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+/* =========================
+   MAIN CONTENT
+   ========================= */
+.content {
+  max-width: 1000px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+
+/* =========================
+   SECTIONS / CARDS
+   ========================= */
+section {
+  background: linear-gradient(
+    160deg,
+    var(--bg-card),
+    #0b1020
+  );
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1.8rem;
+  margin-bottom: 2rem;
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.6);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 25px 55px rgba(0,0,0,0.8),
+    0 0 20px rgba(56,189,248,0.15);
+}
+
+/* =========================
+   HEADINGS
+   ========================= */
+section h2 {
+  color: var(--accent-2);
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+}
+
+section h3 {
+  color: var(--accent-1);
+  margin-top: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+/* =========================
+   TEXT
+   ========================= */
+p {
+  color: var(--text-main);
+  margin-bottom: 0.8rem;
+}
+
+ul {
+  margin-left: 1.2rem;
+}
+
+ul li {
+  margin-bottom: 0.4rem;
+  color: var(--text-main);
+}
+
+/* =========================
+   CODE / FORMULAS
+   ========================= */
+pre {
+  background: #020617;
+  border-left: 4px solid var(--accent-3);
+  padding: 1rem;
+  border-radius: 10px;
+  margin: 1rem 0;
+  overflow-x: auto;
+  color: #ffffff;
+  font-family: Consolas, monospace;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+/* =========================
+   LINKS
+   ========================= */
+a {
+  color: var(--accent-1);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+a:hover {
+  color: var(--accent-2);
+  text-decoration: underline;
+}
+
+/* =========================
+   EXAM TIPS BOX
+   ========================= */
+.exam-tips {
+  border: 2px dashed var(--accent-1);
+  background: linear-gradient(
+    160deg,
+    rgba(56,189,248,0.08),
+    rgba(11,16,32,0.95)
+  );
+  transition: background 0.3s ease;
+}
+
+.exam-tips h2 {
+  color: var(--accent-1);
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.page-footer {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-header);
+}
+
+/* =========================
+   SEARCH BAR
+   ========================= */
+.search-bar {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: #020617;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  transition:
+    border 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: var(--accent-1);
+  box-shadow: 0 0 0 2px rgba(56,189,248,0.2);
+}
+
+.search-bar::placeholder {
+  color: var(--text-muted);
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 1.4rem;
+  }
+}
